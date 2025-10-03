@@ -5,7 +5,7 @@ use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
 
 // Home
-Volt::route('/', 'pages.home');
+Volt::route('/', 'pages.home')->name('home');
 
 // Blog
 Volt::route('/blog-grid', 'pages.blog-grid')->name('blog.grid');
